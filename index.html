@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="hu">
+  <head>
+    <title>Build Point</title>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+
+    <!-- Külső stíluslap -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Ikonok (Font Awesome) -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      integrity="sha512-..."
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link rel="shortcut icon" href="pic/BUILD (1).png" type="image/x-icon">
+  </head>
+
+  <body>
+    <!-- ========= HEADER / NAVBAR ========= -->
+    <header>
+      <nav aria-label="Főmenü" class="navlinks" id="navlinks">
+        <ul id="ull">
+          <li><a href="#home" onclick="removetoggle()">Kezdőlap</a></li>
+          <li><a href="#services" onclick="removetoggle()">Szolgáltatásaink</a></li>
+          <li><a href="#about" onclick="removetoggle()">Rólunk</a></li>
+          <li><a href="#ref" onclick="removetoggle()">Referencia</a></li>
+          <li><a href="#contact" onclick="removetoggle()">Kapcsolat</a></li>
+        </ul>
+        <div class="ham" id="ham" onclick="toggleMenu()">
+          <i class="fa-solid fa-bars" id="hambi"></i>
+        </div>
+      </nav>
+    </header>
+
+    <!-- ========= MAIN CONTENT ========= -->
+    <main>
+      <!-- ======= HERO / HOME SECTION ======= -->
+      <section class="home" id="home">
+        <div class="teszt">
+          <img src="pic/BUILD (1).png" alt="Build Point logó" />
+        </div>
+        <div class="logotext">
+          <h1>Megálmodod, mi megvalósítjuk</h1>
+        </div>
+      </section>
+
+      <!-- ======= SERVICES SECTION ======= -->
+      <section class="services">
+        <!-- Service Box 1 -->
+        <div class="service-box serv1" id="services">
+          <h3>Teljes körű építkezés és felújítás</h3>
+          <ul>
+            <li>Új házak és lakások kivitelezése kulcsrakészen</li>
+            <li>Generálkivitelezés az alapozástól a tetőig</li>
+            <li>Belső felújítás: burkolás, festés, gipszkarton</li>
+            <li>Nyílászárócsere, villany, víz és fűtésszerelés</li>
+          </ul>
+        </div>
+
+        <!-- Service Box 2 -->
+        <div class="service-box serv2">
+          <h3>Külső munkák és kertépítés</h3>
+          <ul>
+            <li>Térkövezés, kerítésépítés, kocsibeállók</li>
+            <li>Füvesítés, növénytelepítés, öntözőrendszer</li>
+            <li>Teraszok, kerti kiülők, medencék építése</li>
+            <li>Külső szigetelés és homlokzatfelújítás</li>
+          </ul>
+        </div>
+
+        <!-- Service Box 3 -->
+        <div class="service-box serv3">
+          <h3>Karbantartás és egyedi megoldások</h3>
+          <ul>
+            <li>Rendszeres karbantartás (fűtés, villany, víz)</li>
+            <li>Egyedi belsőépítészet: konyha, fürdő, beépített bútor</li>
+            <li>Okosotthon-rendszerek kiépítése</li>
+            <li>Hibajavítás és gyorsszerviz</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ======= ABOUT SECTION ======= -->
+      <section class="about" id="about">
+        <div class="aboutpic">
+          <img src="pic/house.png" alt="Ház illusztráció" class="img1" />
+          <video autoplay muted loop playsinline class="img2">
+            <source src="pic/0824.mp4" type="video/mp4">
+            A böngésződ nem támogatja a videó lejátszást.
+          </video>
+
+          <img src="pic/plus.png" alt="Plus jel grafika" class="img3" />
+        </div>
+
+        <div class="abouttext">
+          <div class="about-text">
+            <h2 class="about-title">Rólunk</h2>
+            <p class="lead">
+              A <strong>Build Point</strong> már több mint <strong>7 éve</strong> van jelen a piacon, és ez idő alatt
+              számtalan családnak és vállalkozásnak segítettünk álmaik otthonának megvalósításában. Teljes körű
+              <strong>generálkivitelezéssel</strong> foglalkozunk az első ásótól a kulcsátadásig mindent mi intézünk.
+            </p>
+
+            <p>
+              Ügyfeleinknek nem kell több szakemberrel egyeztetniük, az <strong>alapozástól és szerkezetépítéstől</strong>
+              kezdve a <strong>belső munkákon</strong> át egészen a <strong>kertépítésig</strong> mindent egy kézben tartunk.
+              Legyen új ház építés, felújítás vagy külső-belső átalakítás, csapatunk minden részletre odafigyel.
+            </p>
+
+            <p>
+              Alapértékeink a <strong>minőség, megbízhatóság és átláthatóság</strong>. Nemcsak házakat építünk, hanem
+              <strong>otthonokat teremtünk</strong> ha a nulláról kész otthont szeretnél, a Build Point a legjobb választás.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======= REFERENCES (GALLERY) ======= -->
+      <section class="ref-gallery" id="ref" aria-label="Referencia galéria">
+        <div class="gallery-wrapper">
+          <!-- Nagy kép -->
+          <div class="gallery-main">
+            <img
+              id="gallery-main-img"
+              src="pic/1.jpg"
+              alt="Referencia fő kép - villanyszerelés"
+              loading="lazy"
+            />
+          </div>
+
+          <!-- Kisképek -->
+          <div class="gallery-thumbs" id="gallery-thumbs" role="list">
+            <img src="pic/pexels-pixabay-277667.jpg" class="thumb selected-thumb" data-image="pic/1.jpg" alt="" loading="lazy" role="listitem" />
+            <img src="pic/2.jpg" class="thumb" data-image="pic/2.jpg" alt="" loading="lazy" role="listitem" />
+            <img src="pic/pexels-pixabay-277667.jpg" class="thumb" data-image="pic/1.jpg" alt="" loading="lazy" role="listitem" />
+            <img src="pic/2.jpg" class="thumb" data-image="pic/2.jpg" alt="" loading="lazy" role="listitem" />
+            <img src="pic/pexels-pixabay-277667.jpg" class="thumb" data-image="pic/1.jpg" alt="" loading="lazy" role="listitem" />
+            <img src="pic/2.jpg" class="thumb" data-image="pic/2.jpg" alt="" loading="lazy" role="listitem" />
+            <img src="pic/pexels-pixabay-277667.jpg" class="thumb" data-image="pic/1.jpg" alt="" loading="lazy" role="listitem" />
+            <img src="pic/2.jpg" class="thumb" data-image="pic/2.jpg" alt="" loading="lazy" role="listitem" />
+            <!-- További képek szükség szerint -->
+          </div>
+        </div>
+      </section>
+
+      <!-- ======= CONTACT SECTION ======= -->
+      <section class="contact" id="contact">
+        <h2 class="contact-title">Kapcsolat</h2>
+
+        <div class="contact-wrapper">
+          <!-- Elérhetőségek -->
+          <div class="contact-info">
+            <p><strong>Email:</strong> <a href="mailto:andazol78@gmail.com">andazol78@gmail.com</a></p>
+            <p><strong>Telefon:</strong> <a href="tel:+36704334305">+36 70 433 4305</a></p>
+          </div>
+
+          <!-- Kapcsolati űrlap -->
+          <form
+            action="https://formsubmit.co/kovreka3@gmail.com"
+            method="POST"
+            class="contact-form"
+          >
+            <input type="text" name="name" placeholder="Név" required />
+            <input type="email" name="email" placeholder="Email" required />
+            <textarea name="message" rows="5" placeholder="Üzenet" required></textarea>
+            <button type="submit">Küldés</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- ========= FOOTER ========= -->
+    <footer>
+      <p>&copy; 2025 Build Point (Villám-Vill super kft) - Minden jog fenntartva</p>
+    </footer>
+
+    <!-- ========= SCRIPTS ========= -->
+    <script src="app.js"></script>
+  </body>
+</html>
